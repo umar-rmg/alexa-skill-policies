@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlgoOne Legal - Privacy & Terms</title>
+    <style>
+      :root {
+        --primary: #00bcd4;
+        --dark: #263238;
+        --light: #f4f7f6;
+        --text: #37474f;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color: var(--text);
+        background: var(--light);
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background: var(--dark);
+        color: white;
+        padding: 2rem 1rem;
+        text-align: center;
+        border-bottom: 4px solid var(--primary);
+      }
+      nav {
+        background: white;
+        padding: 1rem;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: var(--primary);
+        font-weight: bold;
+      }
+      .container {
+        max-width: 800px;
+        margin: 2rem auto;
+        background: white;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+      section {
+        display: none; /* Hidden by default */
+        padding-top: 20px;
+      }
+      section:target {
+        display: block; /* Show when linked via # */
+      }
+      /* Default view if no hash is present */
+      #home {
+        display: block;
+      }
+      section:target ~ #home {
+        display: none;
+      }
+
+      h1,
+      h2 {
+        color: var(--dark);
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 10px;
+      }
+      footer {
+        text-align: center;
+        padding: 2rem;
+        font-size: 0.8rem;
+        color: #999;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>AlgoOne Shopping List</h1>
+      <p>Voice-Activated Grocery Intelligence</p>
+    </header>
+
+    <nav>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms of Service</a>
+    </nav>
+
+    <div class="container">
+      <div id="home">
+        <h2>Legal Documentation</h2>
+        <p>
+          Please select the document you wish to view from the menu above. These
+          policies govern the use of the AlgoOne Alexa Skill and associated
+          services.
+        </p>
+      </div>
+
+      <section id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>Last Updated: April 2026</p>
+        <p>
+          At AlgoOne, we take your grocery secrets seriously. We promise not to
+          tell anyone about your midnight cookie cravings.
+        </p>
+
+        <h3>Information We Collect</h3>
+        <ul>
+          <li>
+            <strong>Alexa User ID:</strong> To link your voice commands to your
+            specific shopping list.
+          </li>
+          <li>
+            <strong>Shopping List Items:</strong> We store the items you add
+            (e.g., milk, mangoes) to provide your list in-store.
+          </li>
+          <li>
+            <strong>Phone Number:</strong> Only if you opt-in for WhatsApp
+            notifications to receive your list link.
+          </li>
+        </ul>
+
+        <h3>How We Use Data</h3>
+        <ul>
+          <li>To maintain your real-time shopping list.</li>
+          <li>To send automated confirmation messages via WhatsApp.</li>
+          <li>
+            We do not sell your grocery habits to third-party snack
+            manufacturers.
+          </li>
+        </ul>
+      </section>
+
+      <section id="terms">
+        <h2>Terms of Service</h2>
+        <p>Last Updated: April 2026</p>
+
+        <h3>1. Description of Service</h3>
+        <p>
+          AlgoOne provides a voice-activated shopping list experience via the
+          Alexa Skills Kit. Items added via voice are synced to a central
+          database for retrieval.
+        </p>
+
+        <h3>2. User Responsibilities</h3>
+        <ul>
+          <li>
+            <strong>Accuracy:</strong> While Alexa is smart, she may
+            occasionally mishear "butter" as "gutter." Please verify your list
+            via the WhatsApp confirmation.
+          </li>
+        </ul>
+
+        <h3>3. WhatsApp Notifications</h3>
+        <p>
+          By providing your phone number, you agree to receive automated
+          messages containing your shopping list URL. Standard messaging rates
+          may apply.
+        </p>
+      </section>
+    </div>
+
+    <footer>&copy; 2026 AlgoOne. All rights reserved.</footer>
+  </body>
+</html>
